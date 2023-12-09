@@ -57,3 +57,18 @@ Un enunciado (**statement**) es una unidad de código que tiene un efecto.
 | 2 | Exponente | **|
 | 3 | Multiplicación y División | * | / |
 | 4 | Adición y Sustracción | + | - |
+
+---
+
+## Funciones
+
+En el contexto de la programación, una función es una secuencia de enunciados (*statements*) con un nombre que realizan un cómputo. Las funciones tienen nombre, pueden tener parámetros y pueden retornan un valor. Python ya incluye varias **built-in** en su librería estándar.
+
+Las funciones pueden recibir argumentos. Los argumentos pueden ser posicionales (*positional arguments*) o con nombre (*named arguments*) lo que significa que tienen valores predefinidos.
+
+Para declarar una función usamos la palabra reservada (*keyword*) **def**. En el siguiente ejemplo se declara una variable `my_function` que recibe como argumentos `first_arg` (positional) y `second_arg` (named).
+
+~~~python
+def my_function(first_arg, second_arg = None):
+    return "Something important"
+~~~
